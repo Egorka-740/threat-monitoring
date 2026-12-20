@@ -1,0 +1,32 @@
+[
+    {
+        "ip":"8.8.8.8",
+        "requests_count":2,
+        "malicious":0,
+        "suspicious":0,
+        "risk_score":2,
+        "risk_level":"низкий",
+        "reaction":"Событие зарегистрировано: 8.8.8.8",
+        "vt_status":"ok"
+    },
+    {
+        "ip":"1.1.1.1",
+        "requests_count":1,
+        "malicious":0,
+        "suspicious":0,
+        "risk_score":1,
+        "risk_level":"низкий",
+        "reaction":"Событие зарегистрировано: 1.1.1.1",
+        "vt_status":"ok"
+    },
+    {
+        "ip":"9.9.9.9",
+        "requests_count":4,
+        "malicious":0,
+        "suspicious":1,
+        "risk_score":14,
+        "risk_level":"низкий",
+        "reaction":"Событие зарегистрировано: 9.9.9.9",
+        "vt_status":"ok"
+    }
+]

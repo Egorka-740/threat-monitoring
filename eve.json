@@ -1,0 +1,7 @@
+{"event_type":"dns","src_ip":"192.0.2.10","dest_ip":"8.8.8.8"}
+{"event_type":"dns","src_ip":"192.0.2.10","dest_ip":"8.8.8.8"}
+{"event_type":"dns","src_ip":"192.0.2.20","dest_ip":"1.1.1.1"}
+{"event_type":"dns","src_ip":"192.0.2.30","dest_ip":"9.9.9.9"}
+{"event_type":"dns","src_ip":"192.0.2.30","dest_ip":"9.9.9.9"}
+{"event_type":"dns","src_ip":"192.0.2.30","dest_ip":"9.9.9.9"}
+{"event_type":"dns","src_ip":"192.0.2.30","dest_ip":"9.9.9.9"}

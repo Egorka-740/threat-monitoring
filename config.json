@@ -1,0 +1,10 @@
+{
+    "timeout": 15,
+    "request_delay": 16,
+    "malicious_weight": 20,
+    "suspicious_weight": 10,
+    "dns_max_score": 10,
+    "medium_threshold": 25,
+    "high_threshold": 50,
+    "critical_threshold": 75
+}
