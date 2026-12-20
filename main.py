@@ -204,6 +204,17 @@ def main():
     
     ip_addresses = read_suricata(args.log)
 
+    if not ip_addresses:
+        logging.warning(
+            "Нет данных Suricata. Используется резервный список IP"
+        )
+
+        print("Нет данных Suricata. Проверяем резервные IP")
+
+        ip_addresses = {
+            ip: 0 for ip in config["fallback_ips"]
+        }
+
     results = []
     api_available = bool(api_key)
 
