@@ -7,6 +7,7 @@ import argparse
 import logging
 import os
 import time
+from dotenv import load_dotenv
 
 def load_config(filename):
     with open(filename, "r", encoding = "utf-8") as file:
@@ -197,6 +198,7 @@ def main():
     args.log = args.log or config["log_path"]
     args.output = args.output or config["output_path"]
    
+    load_dotenv()
     api_key = os.getenv("VT_API_KEY")
 
     if not api_key:
