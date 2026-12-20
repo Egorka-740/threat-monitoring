@@ -34,7 +34,7 @@ def read_suricata(filename):
                 except (json.JSONDecodeError, KeyError, TypeError):
                     logging.warning("Некорректная запись в журнале")
 
-    except OSError:
+    except (OSError, UnicodeError):
         logging.error(f"не удалось прочитать файл: {filename}")
     return ip_addresses
 
