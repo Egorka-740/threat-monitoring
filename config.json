@@ -1,4 +1,11 @@
 {
+    "log_path": "eve.json",
+    "output_path": "reports",
+    "fallback_ips": [
+        "8.8.8.8",
+        "1.1.1.1",
+        "9.9.9.9"
+    ],
     "timeout": 15,
     "request_delay": 16,
     "malicious_weight": 20,
