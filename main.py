@@ -181,9 +181,9 @@ def main():
     parser = argparse.ArgumentParser(
         description = "Система мониторинга угроз"
     )
-    parser.add_argument("--log", default = "eve.json")
+    parser.add_argument("--log", default = None)
     parser.add_argument("--config", default = "config.json")
-    parser.add_argument("--output", default = "reports")
+    parser.add_argument("--output", default = None)
     args = parser.parse_args()
     logging.info("система мониторинга запущена")
 
@@ -193,7 +193,10 @@ def main():
         logging.error("ошибка чтения конфигурации: {e}")
         print("ошибка чтения конфигурации: {e}")
         return
-
+    
+    args.log = args.log or config["log_path"]
+    args.output = args.output or config["output_path"]
+   
     api_key = os.getenv("VT_API_KEY")
 
     if not api_key:
